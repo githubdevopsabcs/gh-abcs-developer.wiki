@@ -2,6 +2,7 @@
 
 # Re-route
 
-[Real]https://github.com/githubdevopsabcs/training-manual/wiki
+Real wiki [here](https://github.com/githubdevopsabcs/training-manual/wiki)
+
 
 
